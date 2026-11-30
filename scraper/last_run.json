@@ -7,15 +7,15 @@
       "circolo": "MODENA",
       "stbl": 25.0,
       "ags": 99.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 23.8,
+      "pcc": 1.0,
+      "sd": 23.0,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
       "idxN": 13.8,
       "idxV": 13.8,
       "var": 0.0,
-      "pending": true,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/a778c791-0eec-f111-84e7-3833c5cc230b",
       "top8": false,
       "n": 1
@@ -399,26 +399,6 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/1a0a41d0-c165-f111-a826-6045bd8a538a",
       "top8": false,
       "n": 20
-    },
-    {
-      "data": "07/06/2026",
-      "buche": "18",
-      "gara": "GOLFITALIANO CUP BY CANTINE SANTADI",
-      "circolo": "MODENA",
-      "stbl": 31.0,
-      "ags": 97.0,
-      "pcc": 0.0,
-      "sd": 22.1,
-      "sd_est": null,
-      "cr": 72.2,
-      "sr": 127.0,
-      "idxN": 18.3,
-      "idxV": 17.5,
-      "var": 0.8,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/0c5bcb56-8962-f111-a826-7ced8d59bf91",
-      "top8": false,
-      "n": 21
     }
   ],
   "stats": {
@@ -429,7 +409,7 @@
     "idx_fig": 13.8,
     "theoretical_idx": 14.2
   },
-  "updated_at": "29/11/2026 19:27",
+  "updated_at": "30/11/2026 16:40",
   "hist": [
     {
       "d": "10/02/2021",
@@ -1736,6 +1716,12 @@
     {
       "d": "28/11/2026",
       "sd": 19.4,
+      "iv": 13.8,
+      "in": 13.8
+    },
+    {
+      "d": "29/11/2026",
+      "sd": 23.0,
       "iv": 13.8,
       "in": 13.8
     }
