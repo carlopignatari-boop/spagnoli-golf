@@ -7,15 +7,15 @@
       "circolo": "MODENA",
       "stbl": 27.0,
       "ags": 98.0,
-      "pcc": null,
-      "sd": null,
-      "sd_est": 23.0,
+      "pcc": 0.0,
+      "sd": 23.0,
+      "sd_est": null,
       "cr": 72.2,
       "sr": 127.0,
       "idxN": 14.8,
       "idxV": 14.8,
       "var": 0.0,
-      "pending": true,
+      "pending": false,
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/4ec763e3-44f6-f111-a2ce-70a8a532fcae",
       "top8": false,
       "n": 1
@@ -399,26 +399,6 @@
       "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/8f2596da-b677-f111-ab0e-000d3a4cccf0",
       "top8": false,
       "n": 20
-    },
-    {
-      "data": "28/06/2026",
-      "buche": "18",
-      "gara": "I CHALLENGE EMILIA-ROMAGNA GOLF AMATEUR",
-      "circolo": "MODENA",
-      "stbl": 34.0,
-      "ags": 93.0,
-      "pcc": 0.0,
-      "sd": 18.5,
-      "sd_est": null,
-      "cr": 72.2,
-      "sr": 127.0,
-      "idxN": 17.1,
-      "idxV": 17.0,
-      "var": 0.1,
-      "pending": false,
-      "link": "https://areariservata.federgolf.it/Risultati/ViewDetail/4599b433-0173-f111-ab0d-7ced8d5ad87d",
-      "top8": false,
-      "n": 21
     }
   ],
   "stats": {
@@ -429,7 +409,7 @@
     "idx_fig": 14.8,
     "theoretical_idx": 14.9
   },
-  "updated_at": "12/12/2026 20:30",
+  "updated_at": "13/12/2026 03:05",
   "hist": [
     {
       "d": "10/02/2021",
@@ -1761,6 +1741,12 @@
       "d": "10/12/2026",
       "sd": 23.0,
       "iv": 14.3,
+      "in": 14.8
+    },
+    {
+      "d": "12/12/2026",
+      "sd": 23.0,
+      "iv": 14.8,
       "in": 14.8
     }
   ]
